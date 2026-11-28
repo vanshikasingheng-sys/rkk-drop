@@ -18,7 +18,8 @@
   "v2-5-comedy-cricket-last-over",
   "v2-9-comedy-naya-scooty-padosan",
   "kahani-3-aunty-aur-dadi-ki-entry",
-  "v2-10-comedy-gym-first-day"
+  "v2-10-comedy-gym-first-day",
+  "v2-11-comedy-online-order-box"
  ],
  "days": {
   "2026-11-20": 3,
@@ -29,7 +30,7 @@
   "2026-11-25": 2,
   "2026-11-26": 2,
   "2026-11-27": 2,
-  "2026-11-28": 1
+  "2026-11-28": 2
  },
  "drop_files": [],
  "log": [
@@ -131,6 +132,11 @@
    "id": "v2-10-comedy-gym-first-day",
    "at": "2026-11-28T13:23+05:30",
    "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v2-10-comedy-gym-first-day.mp4"
+  },
+  {
+   "id": "v2-11-comedy-online-order-box",
+   "at": "2026-11-28T20:58+05:30",
+   "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v2-11-comedy-online-order-box.mp4"
   }
  ]
 }

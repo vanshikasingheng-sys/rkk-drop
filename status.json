@@ -146,13 +146,20 @@
    "result": "success",
    "reel": "v2-10-comedy-gym-first-day",
    "run": "46118059463"
+  },
+  {
+   "at": "2026-11-28T21:01+05:30",
+   "kind": "reel",
+   "result": "success",
+   "reel": "v2-11-comedy-online-order-box",
+   "run": "46153027086"
   }
  ],
- "updated": "2026-11-28T13:25+05:30",
- "waiting": 20,
+ "updated": "2026-11-28T21:01+05:30",
+ "waiting": 19,
  "next": [
-  "v2-11-comedy-online-order-box",
   "v2-12-comedy-month-end-credit-card",
-  "kahani-4-dost-ka-bakra-aur-naya-twist"
+  "kahani-4-dost-ka-bakra-aur-naya-twist",
+  "a1200-flat7-flat7-lift-horror"
  ]
 }
