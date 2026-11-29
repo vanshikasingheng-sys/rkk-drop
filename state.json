@@ -20,7 +20,8 @@
   "kahani-3-aunty-aur-dadi-ki-entry",
   "v2-10-comedy-gym-first-day",
   "v2-11-comedy-online-order-box",
-  "v2-12-comedy-month-end-credit-card"
+  "v2-12-comedy-month-end-credit-card",
+  "kahani-4-dost-ka-bakra-aur-naya-twist"
  ],
  "days": {
   "2026-11-20": 3,
@@ -32,7 +33,7 @@
   "2026-11-26": 2,
   "2026-11-27": 2,
   "2026-11-28": 2,
-  "2026-11-29": 1
+  "2026-11-29": 2
  },
  "drop_files": [],
  "log": [
@@ -144,6 +145,11 @@
    "id": "v2-12-comedy-month-end-credit-card",
    "at": "2026-11-29T12:35+05:30",
    "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v2-12-comedy-month-end-credit-card.mp4"
+  },
+  {
+   "id": "kahani-4-dost-ka-bakra-aur-naya-twist",
+   "at": "2026-11-29T20:09+05:30",
+   "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_kahani-4-dost-ka-bakra-aur-naya-twist.mp4"
   }
  ]
 }
