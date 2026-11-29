@@ -19,7 +19,8 @@
   "v2-9-comedy-naya-scooty-padosan",
   "kahani-3-aunty-aur-dadi-ki-entry",
   "v2-10-comedy-gym-first-day",
-  "v2-11-comedy-online-order-box"
+  "v2-11-comedy-online-order-box",
+  "v2-12-comedy-month-end-credit-card"
  ],
  "days": {
   "2026-11-20": 3,
@@ -30,7 +31,8 @@
   "2026-11-25": 2,
   "2026-11-26": 2,
   "2026-11-27": 2,
-  "2026-11-28": 2
+  "2026-11-28": 2,
+  "2026-11-29": 1
  },
  "drop_files": [],
  "log": [
@@ -137,6 +139,11 @@
    "id": "v2-11-comedy-online-order-box",
    "at": "2026-11-28T20:58+05:30",
    "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v2-11-comedy-online-order-box.mp4"
+  },
+  {
+   "id": "v2-12-comedy-month-end-credit-card",
+   "at": "2026-11-29T12:35+05:30",
+   "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v2-12-comedy-month-end-credit-card.mp4"
   }
  ]
 }
