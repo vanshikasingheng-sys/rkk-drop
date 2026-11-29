@@ -160,13 +160,20 @@
    "result": "success",
    "reel": "v2-12-comedy-month-end-credit-card",
    "run": "46234458066"
+  },
+  {
+   "at": "2026-11-29T19:11+05:30",
+   "kind": "long",
+   "result": "success",
+   "reel": "v2-12-comedy-month-end-credit-card",
+   "run": "46268723718"
   }
  ],
- "updated": "2026-11-29T12:37+05:30",
- "waiting": 18,
+ "updated": "2026-11-29T19:11+05:30",
+ "waiting": 32,
  "next": [
   "kahani-4-dost-ka-bakra-aur-naya-twist",
-  "a1200-flat7-flat7-lift-horror",
-  "a1205-ai-ai-voice-typing-boss"
+  "v20261130-1-flat7-lift-me-bhoot",
+  "v20261130-4-ai-fake-boss-voice-scam"
  ]
 }
