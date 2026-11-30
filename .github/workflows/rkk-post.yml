@@ -1,8 +1,7 @@
 name: RKK auto reel
 on:
   schedule:
-    # 2 slots a day (UTC). Each scheduled run also waits a random 0-80 min, so post times vary.
-    - cron: "47 5 * * *"    # ~11:15-12:35 IST
+    # 1 slot a day (UTC). Each scheduled run also waits a random 0-80 min, so post times vary.
     - cron: "13 13 * * *"   # ~18:45-20:05 IST (evening prime time)
   workflow_dispatch:
     inputs:
