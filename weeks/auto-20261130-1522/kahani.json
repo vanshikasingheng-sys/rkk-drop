@@ -1,0 +1,543 @@
+[
+ {
+  "id": "kahani-6-kahani-iphone-part1",
+  "ep": "Part 1",
+  "title": "नया iPhone 16 आ गया, पर जेब खाली! 📱 #Shorts",
+  "description": "रमेश ने मंगवा लिया नया iPhone 16, पर EMI भरने का कोई रास्ता नहीं!\n\n#shorts #iphone16 #comedy #rameshkihaniya",
+  "caption": "क्या आपके साथ भी बिना सोचे खर्चा करने पर ऐसा हुआ है? आगे क्या हुआ? जानने के लिए फॉलो करो — Part 2 जल्दी आ रहा है! #shorts #iphone16 #comedy",
+  "lines": [
+   {
+    "who": "N",
+    "text": "रमेश ने नया iPhone 16 ऑर्डर कर दिया, बिना बैंक बैलेंस देखे!",
+    "set": "home",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "pointUp"
+    },
+    "ex": {
+     "R": "happy"
+    },
+    "show": {
+     "icon": "📱",
+     "text": "Order Confirmed"
+    },
+    "fx": [
+     "flash"
+    ]
+   },
+   {
+    "who": "W",
+    "text": "अरे सुनते हो? ये महीने की EMI कहां से भरोगे?",
+    "set": "home",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "W": "point"
+    },
+    "ex": {
+     "W": "angry"
+    },
+    "show": {
+     "icon": "💸",
+     "text": "EMI Alert"
+    },
+    "fx": []
+   },
+   {
+    "who": "R",
+    "text": "अरे सुनीता, फोन आने तो दो, कोई न कोई जुगाड़ हो जाएगा।",
+    "set": "home",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "explain"
+    },
+    "ex": {
+     "R": "smile"
+    },
+    "show": {},
+    "fx": []
+   },
+   {
+    "who": "W",
+    "text": "जुगाड़ तुम्हारा पुराना है, इस बार राशन भी उधार का है।",
+    "set": "home",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "W": "slump"
+    },
+    "ex": {
+     "W": "worried"
+    },
+    "show": {},
+    "fx": []
+   },
+   {
+    "who": "R",
+    "text": "कल ऑफिस में बॉस से एडवांस सैलरी मांग लूंगा, टेंशन मत लो।",
+    "set": "home",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "wave"
+    },
+    "ex": {
+     "R": "happy"
+    },
+    "show": {},
+    "fx": []
+   },
+   {
+    "who": "N",
+    "text": "अगली सुबह रमेश बड़े अरमान लेकर ऑफिस पहुंचा, पर आगे मिला बड़ा झटका।",
+    "set": "office",
+    "cast": [
+     "R",
+     "M"
+    ],
+    "pose": {
+     "R": "walkPhone"
+    },
+    "ex": {
+     "R": "shock"
+    },
+    "show": {
+     "icon": "🏢",
+     "text": "Office Morning"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "M",
+    "text": "रमेश, इस महीने कोई एडवांस सैलरी नहीं मिलेगी, कंपनी लॉस में है!",
+    "set": "office",
+    "cast": [
+     "R",
+     "M"
+    ],
+    "pose": {
+     "M": "point"
+    },
+    "ex": {
+     "M": "angry"
+    },
+    "show": {},
+    "fx": []
+   },
+   {
+    "who": "R",
+    "text": "सर, मेरी तो सांसें अटक गईं, फोन का डिलीवरी बॉय रास्ते में है!",
+    "set": "office",
+    "cast": [
+     "R",
+     "M"
+    ],
+    "pose": {
+     "R": "shock"
+    },
+    "ex": {
+     "R": "shock"
+    },
+    "show": {
+     "icon": "📦",
+     "text": "Out For Delivery"
+    },
+    "fx": [
+     "shake"
+    ]
+   },
+   {
+    "who": "N",
+    "text": "आगे क्या हुआ? जानने के लिए फॉलो करो — Part 2 जल्दी आ रहा है!",
+    "set": "office",
+    "cast": [
+     "R"
+    ],
+    "pose": {
+     "N": "pointUp"
+    },
+    "ex": {
+     "N": "neutral"
+    },
+    "show": {},
+    "fx": []
+   }
+  ],
+  "sname": "नया iPhone 16 और रमेश का कर्ज़",
+  "badge": "IPHONE 16 KA BHUKA",
+  "series": "kahani"
+ },
+ {
+  "id": "kahani-7-kahani-iphone-part2",
+  "ep": "Part 2",
+  "title": "बॉस ने मना किया तो दोस्त ने बताया खतरनाक आइडिया! 😱 #Shorts",
+  "description": "रमेश फंसा मुसीबत में, अब दोस्त ने दिया एक ऐसा सुझाव जो और भारी पड़ने वाला है!\n\n#shorts #iphone16 #comedy #rameshkihaniya",
+  "caption": "क्या दोस्त की सलाह पर कभी आपने भी ऐसा रिस्क लिया है? आगे क्या हुआ? जानने के लिए फॉलो करो — Part 3 जल्दी आ रहा है! #shorts #iphone16 #comedy",
+  "lines": [
+   {
+    "who": "N",
+    "text": "बॉस से मना सुनने के बाद रमेश सीधा अपने जिगरी दोस्त विक्की के पास गया।",
+    "set": "hall",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "walkPhone"
+    },
+    "ex": {
+     "R": "worried"
+    },
+    "show": {
+     "icon": "☕",
+     "text": "Tea Stall"
+    },
+    "fx": []
+   },
+   {
+    "who": "R",
+    "text": "विक्की भाई, फोन आ गया है और जेब में सिर्फ पचास रुपये हैं!",
+    "set": "hall",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "slump"
+    },
+    "ex": {
+     "R": "sad"
+    },
+    "show": {
+     "icon": "💵",
+     "text": "50 Rs Only"
+    },
+    "fx": []
+   },
+   {
+    "who": "F",
+    "text": "इसमें रोने की क्या बात है? पुरानी वाली घड़ी OLX पर बेच दे!",
+    "set": "hall",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "F": "idea"
+    },
+    "ex": {
+     "F": "smile"
+    },
+    "show": {
+     "icon": "⌚",
+     "text": "Old Watch"
+    },
+    "fx": []
+   },
+   {
+    "who": "R",
+    "text": "पर वो घड़ी तो मुझे पापा ने बर्थडे पर दी थी यार!",
+    "set": "hall",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "shock"
+    },
+    "ex": {
+     "R": "shock"
+    },
+    "show": {},
+    "fx": []
+   },
+   {
+    "who": "F",
+    "text": "आईफोन चलाना है तो थोड़ा त्याग तो करना ही पड़ेगा मेरे भाई।",
+    "set": "hall",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "F": "point"
+    },
+    "ex": {
+     "F": "happy"
+    },
+    "show": {},
+    "fx": []
+   },
+   {
+    "who": "N",
+    "text": "रमेश ने मजबूरी में घड़ी का ad डाल दिया, और पांच मिनट में ग्राहक आ गया।",
+    "set": "home",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "point"
+    },
+    "ex": {
+     "R": "smile"
+    },
+    "show": {
+     "icon": "📱",
+     "text": "OLX Buyer"
+    },
+    "fx": [
+     "flash"
+    ]
+   },
+   {
+    "who": "W",
+    "text": "देखो रमेश, ग्राहक आ गया है, पर ये तो वही पुराना पड़ोसी निकला!",
+    "set": "home",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "W": "shock"
+    },
+    "ex": {
+     "W": "shock"
+    },
+    "show": {
+     "icon": "🚪",
+     "text": "Neighbor at Door"
+    },
+    "fx": []
+   },
+   {
+    "who": "R",
+    "text": "अरे शर्मा जी! आप मेरी घड़ी खरीदने आए हो?",
+    "set": "home",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "shock"
+    },
+    "ex": {
+     "R": "shock"
+    },
+    "show": {},
+    "fx": []
+   },
+   {
+    "who": "N",
+    "text": "आगे क्या हुआ? जानने के लिए फॉलो करो — Part 3 जल्दी आ रहा है!",
+    "set": "home",
+    "cast": [
+     "R"
+    ],
+    "pose": {
+     "N": "pointUp"
+    },
+    "ex": {
+     "N": "neutral"
+    },
+    "show": {},
+    "fx": []
+   }
+  ],
+  "sname": "नया iPhone 16 और रमेश का कर्ज़",
+  "badge": "IPHONE 16 KA BHUKA",
+  "series": "kahani"
+ },
+ {
+  "id": "kahani-8-kahani-iphone-part3",
+  "ep": "Part 3",
+  "title": "पड़ोसी ने खोली पोल और बेटी ने जीता दिल! ❤️ #Shorts",
+  "description": "रमेश की नई कहानी का मजेदार अंत, जिसे देखकर आपके चेहरे पर मुस्कान आ जाएगी!\n\n#shorts #iphone16 #comedy #rameshkihaniya",
+  "caption": "क्या आपके घर में भी बच्चे ऐसी बातें बोल देते हैं? कमेंट करके बताओ! ऐसी और कहानियों के लिए फॉलो करो! #shorts #iphone16 #family",
+  "lines": [
+   {
+    "who": "N",
+    "text": "पड़ोसी शर्मा जी ने रमेश की पुरानी घड़ी हाथ में ली और एक राज खोल दिया।",
+    "set": "home",
+    "cast": [
+     "R",
+     "A"
+    ],
+    "pose": {
+     "R": "slump"
+    },
+    "ex": {
+     "R": "worried"
+    },
+    "show": {
+     "icon": "⌚",
+     "text": "Old Watch"
+    },
+    "fx": []
+   },
+   {
+    "who": "A",
+    "text": "अरे रमेश बेटा, ये तो वही घड़ी है जो पिछले साल क,बाड़ वाले को दी थी!",
+    "set": "home",
+    "cast": [
+     "R",
+     "A"
+    ],
+    "pose": {
+     "A": "point"
+    },
+    "ex": {
+     "A": "smile"
+    },
+    "show": {},
+    "fx": []
+   },
+   {
+    "who": "R",
+    "text": "चुप रहिए शर्मा जी! कबाड़ वाले से मैंने ही तो वापस खरीदी थी!",
+    "set": "home",
+    "cast": [
+     "R",
+     "A"
+    ],
+    "pose": {
+     "R": "angry"
+    },
+    "ex": {
+     "R": "angry"
+    },
+    "show": {},
+    "fx": []
+   },
+   {
+    "who": "W",
+    "text": "लो कर लो बात! आईफोन के चक्कर में घर की पोल खुल गई।",
+    "set": "home",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "W": "slump"
+    },
+    "ex": {
+     "W": "angry"
+    },
+    "show": {},
+    "fx": []
+   },
+   {
+    "who": "N",
+    "text": "तभी रमेश की छोटी बेटी पिंकी अपना गुल्लक लेकर वहां आ गई।",
+    "set": "home",
+    "cast": [
+     "R",
+     "C"
+    ],
+    "pose": {
+     "C": "walkPhone"
+    },
+    "ex": {
+     "C": "happy"
+    },
+    "show": {
+     "icon": "💰",
+     "text": "Piggy Bank"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "C",
+    "text": "पापा, आप रो मत, ये लो मेरे गुल्लक के सारे पैसे!",
+    "set": "home",
+    "cast": [
+     "R",
+     "C"
+    ],
+    "pose": {
+     "C": "explain"
+    },
+    "ex": {
+     "C": "smile"
+    },
+    "show": {
+     "icon": "🪙",
+     "text": "Pocket Money"
+    },
+    "fx": []
+   },
+   {
+    "who": "R",
+    "text": "बेटी के हाथ में पांच सौ के सिक्के देखकर रमेश की आंखें भर आईं।",
+    "set": "home",
+    "cast": [
+     "R",
+     "C"
+    ],
+    "pose": {
+     "R": "shock"
+    },
+    "ex": {
+     "R": "sad"
+    },
+    "show": {},
+    "fx": []
+   },
+   {
+    "who": "R",
+    "text": "बेटा, आईफोन गया तेल लेने, पापा को तुम्हारी गुल्लक नहीं चाहिए!",
+    "set": "home",
+    "cast": [
+     "R",
+     "C"
+    ],
+    "pose": {
+     "R": "cheer"
+    },
+    "ex": {
+     "R": "happy"
+    },
+    "show": {
+     "icon": "❤️",
+     "text": "True Love"
+    },
+    "fx": []
+   },
+   {
+    "who": "N",
+    "text": "क्या आपके बच्चे भी ऐसे दिल जीत लेते हैं? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "home",
+    "cast": [
+     "R"
+    ],
+    "pose": {
+     "N": "pointUp"
+    },
+    "ex": {
+     "N": "neutral"
+    },
+    "show": {},
+    "fx": []
+   }
+  ],
+  "sname": "नया iPhone 16 और रमेश का कर्ज़",
+  "badge": "IPHONE 16 KA BHUKA",
+  "series": "kahani"
+ }
+]

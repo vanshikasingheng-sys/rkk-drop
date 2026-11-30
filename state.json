@@ -21,7 +21,8 @@
   "v2-10-comedy-gym-first-day",
   "v2-11-comedy-online-order-box",
   "v2-12-comedy-month-end-credit-card",
-  "kahani-4-dost-ka-bakra-aur-naya-twist"
+  "kahani-4-dost-ka-bakra-aur-naya-twist",
+  "v20261130-1-flat7-lift-me-bhoot"
  ],
  "days": {
   "2026-11-20": 3,
@@ -33,7 +34,8 @@
   "2026-11-26": 2,
   "2026-11-27": 2,
   "2026-11-28": 2,
-  "2026-11-29": 2
+  "2026-11-29": 2,
+  "2026-11-30": 1
  },
  "drop_files": [],
  "log": [
@@ -150,6 +152,11 @@
    "id": "kahani-4-dost-ka-bakra-aur-naya-twist",
    "at": "2026-11-29T20:09+05:30",
    "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_kahani-4-dost-ka-bakra-aur-naya-twist.mp4"
+  },
+  {
+   "id": "v20261130-1-flat7-lift-me-bhoot",
+   "at": "2026-11-30T20:59+05:30",
+   "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261130-1-flat7-lift-me-bhoot.mp4"
   }
  ]
 }
