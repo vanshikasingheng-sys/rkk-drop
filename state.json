@@ -23,7 +23,8 @@
   "v2-12-comedy-month-end-credit-card",
   "kahani-4-dost-ka-bakra-aur-naya-twist",
   "v20261130-1-flat7-lift-me-bhoot",
-  "v20261130-4-ai-fake-boss-voice-scam"
+  "v20261130-4-ai-fake-boss-voice-scam",
+  "v20261130-2-comedy-upi-galti-4500"
  ],
  "days": {
   "2026-11-20": 3,
@@ -37,7 +38,8 @@
   "2026-11-28": 2,
   "2026-11-29": 2,
   "2026-11-30": 1,
-  "2026-12-01": 1
+  "2026-12-01": 1,
+  "2026-12-02": 1
  },
  "drop_files": [],
  "log": [
@@ -164,6 +166,11 @@
    "id": "v20261130-4-ai-fake-boss-voice-scam",
    "at": "2026-12-01T21:42+05:30",
    "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261130-4-ai-fake-boss-voice-scam.mp4"
+  },
+  {
+   "id": "v20261130-2-comedy-upi-galti-4500",
+   "at": "2026-12-02T21:36+05:30",
+   "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261130-2-comedy-upi-galti-4500.mp4"
   }
  ]
 }
