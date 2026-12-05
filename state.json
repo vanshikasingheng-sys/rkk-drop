@@ -26,7 +26,8 @@
   "v20261130-4-ai-fake-boss-voice-scam",
   "v20261130-2-comedy-upi-galti-4500",
   "kahani-5-climax-aur-pyara-payoff",
-  "v20261130-3-flat7-aadhi-raat-bijli-cut"
+  "v20261130-3-flat7-aadhi-raat-bijli-cut",
+  "v20261130-13-ai-mummy-birthday-dear-customer"
  ],
  "days": {
   "2026-11-20": 3,
@@ -43,7 +44,8 @@
   "2026-12-01": 1,
   "2026-12-02": 1,
   "2026-12-03": 1,
-  "2026-12-04": 1
+  "2026-12-04": 1,
+  "2026-12-05": 1
  },
  "drop_files": [],
  "log": [
@@ -185,6 +187,11 @@
    "id": "v20261130-3-flat7-aadhi-raat-bijli-cut",
    "at": "2026-12-04T21:18+05:30",
    "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261130-3-flat7-aadhi-raat-bijli-cut.mp4"
+  },
+  {
+   "id": "v20261130-13-ai-mummy-birthday-dear-customer",
+   "at": "2026-12-05T20:01+05:30",
+   "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261130-13-ai-mummy-birthday-dear-customer.mp4"
   }
  ]
 }
