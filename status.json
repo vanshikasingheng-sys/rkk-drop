@@ -216,10 +216,17 @@
    "result": "success",
    "reel": "v20261130-13-ai-mummy-birthday-dear-customer",
    "run": "47529193845"
+  },
+  {
+   "at": "2026-12-06T19:13+05:30",
+   "kind": "long",
+   "result": "success",
+   "reel": "v20261130-13-ai-mummy-birthday-dear-customer",
+   "run": "47656270716"
   }
  ],
- "updated": "2026-12-05T20:04+05:30",
- "waiting": 28,
+ "updated": "2026-12-06T19:13+05:30",
+ "waiting": 42,
  "next": [
   "v20261130-6-comedy-bijli-bill-ac-nahi",
   "v2-7-dil-maa-ki-shawl",
