@@ -28,7 +28,8 @@
   "kahani-5-climax-aur-pyara-payoff",
   "v20261130-3-flat7-aadhi-raat-bijli-cut",
   "v20261130-13-ai-mummy-birthday-dear-customer",
-  "v20261130-6-comedy-bijli-bill-ac-nahi"
+  "v20261130-6-comedy-bijli-bill-ac-nahi",
+  "v2-7-dil-maa-ki-shawl"
  ],
  "days": {
   "2026-11-20": 3,
@@ -47,7 +48,8 @@
   "2026-12-03": 1,
   "2026-12-04": 1,
   "2026-12-05": 1,
-  "2026-12-07": 1
+  "2026-12-07": 1,
+  "2026-12-08": 1
  },
  "drop_files": [],
  "log": [
@@ -204,6 +206,11 @@
    "id": "v20261130-6-comedy-bijli-bill-ac-nahi",
    "at": "2026-12-07T09:50+05:30",
    "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261130-6-comedy-bijli-bill-ac-nahi.mp4"
+  },
+  {
+   "id": "v2-7-dil-maa-ki-shawl",
+   "at": "2026-12-08T09:49+05:30",
+   "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v2-7-dil-maa-ki-shawl.mp4"
   }
  ],
  "long_done": [
