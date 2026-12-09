@@ -237,13 +237,20 @@
    "result": "success",
    "reel": "v2-7-dil-maa-ki-shawl",
    "run": "47979302375"
+  },
+  {
+   "at": "2026-12-09T09:37+05:30",
+   "kind": "reel",
+   "result": "success",
+   "reel": "v20261130-5-flat7-baraat-dj-bhoot",
+   "run": "48224315960"
   }
  ],
- "updated": "2026-12-08T09:50+05:30",
- "waiting": 40,
+ "updated": "2026-12-09T09:37+05:30",
+ "waiting": 39,
  "next": [
-  "v20261130-5-flat7-baraat-dj-bhoot",
   "v20261130-7-comedy-mummy-google-maps",
-  "v20261130-8-comedy-swiggy-order-padosi"
+  "v20261130-8-comedy-swiggy-order-padosi",
+  "v2-14-dil-papa-ki-ghadi"
  ]
 }
