@@ -1,0 +1,2285 @@
+[
+ {
+  "id": "v20261213-1-flat7-raat-3-baje-kharrate",
+  "ep": "",
+  "series": "flat7",
+  "badge": "KAALI RAAT",
+  "hook": "रात 3 बजे बेडरूम के नीचे से खर्राटों की आवाज़ आई!",
+  "title": "रात 3 बजे बेड के नीचे कौन सोया था? 😱 #Shorts",
+  "description": "रमेश के बेड के नीचे रात 3 बजे अजीब आवाज़ें आने लगीं। क्या घर में कोई भूत घुस आया था?\n#RameshKiKahaniya #HorrorComedy #HindiCartoon #Shorts",
+  "caption": "रात 3 बजे बेडरूम के नीचे से खर्राटों की आवाज़ आई! आपके साथ ऐसा हो तो क्या करोगे? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #HorrorComedy #HindiShorts #Cartoon",
+  "lines": [
+   {
+    "who": "N",
+    "text": "रात 3 बजे बेडरूम के नीचे से खर्राटों की आवाज़ आई!",
+    "set": "bedroom",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "shock",
+     "W": "idle"
+    },
+    "ex": {
+     "R": "shock",
+     "W": "neutral"
+    },
+    "show": {
+     "icon": "🕒",
+     "text": "रात 3:00 बजे"
+    },
+    "fx": [
+     "dark"
+    ]
+   },
+   {
+    "who": "R",
+    "text": "अरे उठो, बेड के नीचे कोई बहुत ज़ोर से सो रहा है!",
+    "set": "bedroom",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "point",
+     "W": "shock"
+    },
+    "ex": {
+     "R": "worried",
+     "W": "shock"
+    },
+    "fx": [
+     "shake"
+    ]
+   },
+   {
+    "who": "W",
+    "text": "तुम नीचे देखो, मेरे फोन में तो बस 2% battery बची है।",
+    "set": "bedroom",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "slump",
+     "W": "explain"
+    },
+    "ex": {
+     "R": "worried",
+     "W": "worried"
+    },
+    "show": {
+     "icon": "🪫",
+     "text": "2% Battery"
+    }
+   },
+   {
+    "who": "R",
+    "text": "फोन की टॉर्च जलाता हूँ, जो होगा देखा जाएगा।",
+    "set": "bedroom",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "pointUp",
+     "W": "ear"
+    },
+    "ex": {
+     "R": "worried",
+     "W": "worried"
+    },
+    "fx": [
+     "flash"
+    ]
+   },
+   {
+    "who": "N",
+    "text": "रमेश ने काँपते हाथों से बेड की चादर ऊपर उठाई।",
+    "set": "bedroom",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "shock",
+     "W": "shock"
+    },
+    "ex": {
+     "R": "shock",
+     "W": "shock"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "R",
+    "text": "अरे ये तो मेरा पुराना ब्लूटूथ स्पीकर ऑन रह गया है!",
+    "set": "bedroom",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "idea",
+     "W": "shock"
+    },
+    "ex": {
+     "R": "happy",
+     "W": "angry"
+    },
+    "show": {
+     "icon": "🔊",
+     "text": "नींद वाला म्यूज़िक"
+    }
+   },
+   {
+    "who": "W",
+    "text": "स्लीप म्यूज़िक चलाकर सोए थे और मुझे हार्ट अटैक दे दिया!",
+    "set": "bedroom",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "idle",
+     "W": "point"
+    },
+    "ex": {
+     "R": "smile",
+     "W": "angry"
+    }
+   },
+   {
+    "who": "N",
+    "text": "रात में सबसे ज़्यादा किस आवाज़ से डर लगता है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "bedroom",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "wave",
+     "W": "slump"
+    },
+    "ex": {
+     "R": "smile",
+     "W": "worried"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v20261213-2-comedy-mall-sale-bill",
+  "ep": "",
+  "series": "comedy",
+  "badge": "PAISA PANGA",
+  "hook": "सिर्फ ₹500 की शर्ट लेने गए थे, बिल बना ₹8,500!",
+  "title": "मॉल की 50% Sale ने रमेश को कंगाल कर दिया 💸 #Shorts",
+  "description": "रमेश अपनी ₹500 की शर्ट लेने मॉल गया था, पर 50% सेल के बिल ने उसकी होश उड़ा दिए।\n#RameshKiKahaniya #MiddleClass #ComedyShorts #Shorts",
+  "caption": "सिर्फ ₹500 की शर्ट लेने गए थे, बिल बना ₹8,500! सेल देखकर आप भी कंट्रोल खो देते हो? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #PaisaPanga #HindiShorts #Cartoon",
+  "lines": [
+   {
+    "who": "N",
+    "text": "सिर्फ ₹500 की शर्ट लेने गए थे, बिल बना ₹8,500!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "shock",
+     "W": "happy"
+    },
+    "ex": {
+     "R": "shock",
+     "W": "happy"
+    },
+    "show": {
+     "icon": "🧾",
+     "text": "बिल: ₹8,500"
+    }
+   },
+   {
+    "who": "R",
+    "text": "मैं तो बस अपनी ₹500 वाली शर्ट लेने गया था!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "explain",
+     "W": "idle"
+    },
+    "ex": {
+     "R": "worried",
+     "W": "smile"
+    }
+   },
+   {
+    "who": "W",
+    "text": "50% sale चल रही थी, इसलिए पूरे घर के बैग ले लिए!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "slump",
+     "W": "cheer"
+    },
+    "ex": {
+     "R": "sad",
+     "W": "happy"
+    },
+    "show": {
+     "icon": "🏷️",
+     "text": "50% Sale"
+    }
+   },
+   {
+    "who": "R",
+    "text": "कल ही कार की EMI कटनी है, वो पैसा कहाँ से आएगा?",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "worried",
+     "W": "explain"
+    },
+    "ex": {
+     "R": "worried",
+     "W": "neutral"
+    },
+    "show": {
+     "icon": "📲",
+     "text": "EMI Alert SMS"
+    },
+    "fx": [
+     "phone"
+    ]
+   },
+   {
+    "who": "W",
+    "text": "EMI वाले अकाउंट से ही तो कार्ड स्वाइप किया है मैंने!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "shock",
+     "W": "explain"
+    },
+    "ex": {
+     "R": "shock",
+     "W": "happy"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "R",
+    "text": "अच्छा, कम से कम मेरी ₹500 की शर्ट तो आ गई होगी!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "point",
+     "W": "slump"
+    },
+    "ex": {
+     "R": "smile",
+     "W": "sad"
+    }
+   },
+   {
+    "who": "W",
+    "text": "अरे वो तो साइज नहीं मिला, तुम्हारे लिए कुछ नहीं लिया!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "slump",
+     "W": "explain"
+    },
+    "ex": {
+     "R": "angry",
+     "W": "smile"
+    }
+   },
+   {
+    "who": "N",
+    "text": "क्या आपके घर में भी सेल के नाम पर यही होता है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "slump",
+     "W": "wave"
+    },
+    "ex": {
+     "R": "sad",
+     "W": "happy"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v20261213-3-ai-chef-recipe-dhokha",
+  "ep": "",
+  "series": "ai",
+  "badge": "RAMESH VS AI",
+  "hook": "AI ने पनीर को पानी समझा… और कढ़ाई में तमाशा हो गया!",
+  "title": "AI ने पनीर को पानी समझा, रमेश ने बना दी सब्ज़ी 🤖 #Shorts",
+  "description": "रमेश ने AI से पूछकर पनीर बनाने की सोची, पर AI की एक ग़लती ने कढ़ाई भर पानी कर दिया।\n#RameshKiKahaniya #AIComedy #HindiCartoon #Shorts",
+  "caption": "AI ने पनीर को पानी समझा… और कढ़ाई में तमाशा हो गया! क्या आपने कभी AI की रेसिपी ट्राई की है? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #RameshVsAI #HindiShorts #Cartoon",
+  "lines": [
+   {
+    "who": "N",
+    "text": "AI ने पनीर को पानी समझा… और कढ़ाई में तमाशा हो गया!",
+    "set": "kitchen (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "happy",
+     "B": "idle"
+    },
+    "ex": {
+     "R": "happy",
+     "B": "smile"
+    },
+    "show": {
+     "icon": "🤖",
+     "text": "AI Chef Mode"
+    }
+   },
+   {
+    "who": "R",
+    "text": "भाई AI, आज जल्दी से पनीर की सब्ज़ी बनानी है!",
+    "set": "kitchen (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "explain",
+     "B": "explain"
+    },
+    "ex": {
+     "R": "happy",
+     "B": "happy"
+    }
+   },
+   {
+    "who": "B",
+    "text": "मसाले भूनो और मुख्य चीज़ को छोटे टुकड़ों में काट लो।",
+    "set": "kitchen (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "idle",
+     "B": "pointUp"
+    },
+    "ex": {
+     "R": "smile",
+     "B": "smile"
+    }
+   },
+   {
+    "who": "R",
+    "text": "पनीर तो खत्म है, क्या मैं पानी को टुकड़ों में काट दूँ?",
+    "set": "kitchen (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "idea",
+     "B": "idle"
+    },
+    "ex": {
+     "R": "happy",
+     "B": "neutral"
+    },
+    "show": {
+     "icon": "💧",
+     "text": "पानी के टुकड़े?"
+    }
+   },
+   {
+    "who": "B",
+    "text": "हाँ, वही डाल दो, एकदम ताज़ा और हल्का रहेगा!",
+    "set": "kitchen (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "cheer",
+     "B": "explain"
+    },
+    "ex": {
+     "R": "happy",
+     "B": "smile"
+    }
+   },
+   {
+    "who": "R",
+    "text": "अरे ये तो उबलता हुआ सादा पानी है, पनीर कहाँ गया?",
+    "set": "kitchen (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "shock",
+     "B": "idle"
+    },
+    "ex": {
+     "R": "shock",
+     "B": "neutral"
+    },
+    "fx": [
+     "shake"
+    ]
+   },
+   {
+    "who": "B",
+    "text": "माफ़ करना, मैंने 'पनीर' को 'पानी' पढ़ लिया था!",
+    "set": "kitchen (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "slump",
+     "B": "explain"
+    },
+    "ex": {
+     "R": "angry",
+     "B": "happy"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "N",
+    "text": "AI पर आँख बंद करके भरोसा करना कितना भारी पड़ता है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "kitchen (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "slump",
+     "B": "wave"
+    },
+    "ex": {
+     "R": "sad",
+     "B": "smile"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v20261213-4-comedy-aunty-paani-tanki",
+  "ep": "",
+  "series": "comedy",
+  "badge": "FULL ON COMEDY",
+  "hook": "सुबह 6 बजे छत से झरना बहने लगा… टंकी भूल गया रमेश!",
+  "title": "सुबह 6 बजे पानी की मोटर ने मचाया हंगामा 😂 #Shorts",
+  "description": "रमेश सुबह-सुबह मोटर चलाकर भूल गया और पड़ोसन आंटी ने दरवाज़ा खटखटा दिया।\n#RameshKiKahaniya #PadosanAunty #ComedyShorts #Shorts",
+  "caption": "सुबह 6 बजे छत से झरना बहने लगा… टंकी भूल गया रमेश! आपके घर की मोटर कभी ओवरफ्लो हुई है? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #ComedyShorts #HindiCartoon #Shorts",
+  "lines": [
+   {
+    "who": "N",
+    "text": "सुबह 6 बजे छत से झरना बहने लगा… टंकी भूल गया रमेश!",
+    "set": "society",
+    "cast": [
+     "R",
+     "A"
+    ],
+    "pose": {
+     "R": "shock",
+     "A": "point"
+    },
+    "ex": {
+     "R": "shock",
+     "A": "angry"
+    },
+    "show": {
+     "icon": "🚿",
+     "text": "मोटर ऑन"
+    },
+    "fx": [
+     "shake"
+    ]
+   },
+   {
+    "who": "A",
+    "text": "रमेश भैया, छत से पानी झरने की तरह गिर रहा है!",
+    "set": "society",
+    "cast": [
+     "R",
+     "A"
+    ],
+    "pose": {
+     "R": "worried",
+     "A": "pointUp"
+    },
+    "ex": {
+     "R": "worried",
+     "A": "angry"
+    }
+   },
+   {
+    "who": "R",
+    "text": "आंटी बस पाँच मिनट में बंद कर दूँगा, टंकी भरने वाली है!",
+    "set": "society",
+    "cast": [
+     "R",
+     "A"
+    ],
+    "pose": {
+     "R": "explain",
+     "A": "idle"
+    },
+    "ex": {
+     "R": "smile",
+     "A": "angry"
+    }
+   },
+   {
+    "who": "A",
+    "text": "पाँच मिनट पहले ही तो तुम्हारी बीवी ने कहा था टंकी फुल है!",
+    "set": "society",
+    "cast": [
+     "R",
+     "A"
+    ],
+    "pose": {
+     "R": "shock",
+     "A": "explain"
+    },
+    "ex": {
+     "R": "shock",
+     "A": "neutral"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "R",
+    "text": "अरे मैं तो नीचे भागा, पर बोर्ड में स्विच नहीं मिला!",
+    "set": "society",
+    "cast": [
+     "R",
+     "A"
+    ],
+    "pose": {
+     "R": "idea",
+     "A": "slump"
+    },
+    "ex": {
+     "R": "worried",
+     "A": "angry"
+    }
+   },
+   {
+    "who": "A",
+    "text": "अरे बटन के ऊपर लाल टेप चिपकाया था, वही दबा दो!",
+    "set": "society",
+    "cast": [
+     "R",
+     "A"
+    ],
+    "pose": {
+     "R": "pointUp",
+     "A": "point"
+    },
+    "ex": {
+     "R": "happy",
+     "A": "smile"
+    },
+    "show": {
+     "icon": "🔴",
+     "text": "लाल बटन"
+    }
+   },
+   {
+    "who": "R",
+    "text": "बटन दबाया तो फ्रिज बंद हो गया, पानी अभी भी चल रहा है!",
+    "set": "society",
+    "cast": [
+     "R",
+     "A"
+    ],
+    "pose": {
+     "R": "slump",
+     "A": "shock"
+    },
+    "ex": {
+     "R": "sad",
+     "A": "shock"
+    }
+   },
+   {
+    "who": "N",
+    "text": "आपने कभी जल्दबाज़ी में ग़लत स्विच बंद किया है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "society",
+    "cast": [
+     "R",
+     "A"
+    ],
+    "pose": {
+     "R": "slump",
+     "A": "wave"
+    },
+    "ex": {
+     "R": "sad",
+     "A": "smile"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v20261213-5-dil-papa-ki-diary",
+  "ep": "",
+  "series": "dil",
+  "badge": "DIL KI BAAT",
+  "hook": "पापा की पुरानी डायरी खोली, आखिरी पन्ने ने आँखें भर दीं!",
+  "title": "पापा की पुरानी डायरी का आखिरी पन्ना ❤️ #Shorts",
+  "description": "रमेश को पापा की पुरानी डायरी मिली, जिसमें लिखा हर हिसाब दिल छू गया।\n#RameshKiKahaniya #DilKiBaat #EmotionalStory #Shorts",
+  "caption": "पापा की पुरानी डायरी खोली, आखिरी पन्ने ने आँखें भर दीं! अपने पापा की कौन सी बात आपको सबसे ज़्यादा याद आती है? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #DilKiBaat #HindiShorts #Cartoon",
+  "lines": [
+   {
+    "who": "N",
+    "text": "पापा की पुरानी डायरी खोली, आखिरी पन्ने ने आँखें भर दीं!",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "U"
+    ],
+    "pose": {
+     "R": "shock",
+     "U": "idle"
+    },
+    "ex": {
+     "R": "worried",
+     "U": "smile"
+    },
+    "show": {
+     "icon": "📓",
+     "text": "पापा की डायरी"
+    }
+   },
+   {
+    "who": "R",
+    "text": "पापा, इस डायरी में आपने हर महीने के छोटे-छोटे खर्च लिखे हैं।",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "U"
+    ],
+    "pose": {
+     "R": "explain",
+     "U": "idle"
+    },
+    "ex": {
+     "R": "neutral",
+     "U": "smile"
+    }
+   },
+   {
+    "who": "U",
+    "text": "हाँ बेटा, तब हर रुपये का हिसाब रखना ज़रूरी होता था।",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "U"
+    ],
+    "pose": {
+     "R": "ear",
+     "U": "explain"
+    },
+    "ex": {
+     "R": "smile",
+     "U": "smile"
+    }
+   },
+   {
+    "who": "N",
+    "text": "रमेश ने आखिरी पन्ना पलटा जहाँ तारीख के साथ एक नोट था।",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "U"
+    ],
+    "pose": {
+     "R": "shock",
+     "U": "idle"
+    },
+    "ex": {
+     "R": "sad",
+     "U": "neutral"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "R",
+    "text": "यहाँ लिखा है— आज खुद का जूता नहीं लिया, रमेश की किताब ली।",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "U"
+    ],
+    "pose": {
+     "R": "sad",
+     "U": "shock"
+    },
+    "ex": {
+     "R": "sad",
+     "U": "sad"
+    },
+    "show": {
+     "icon": "📖",
+     "text": "किताब का हिसाब"
+    }
+   },
+   {
+    "who": "U",
+    "text": "तुम्हारे बोर्ड एग्जाम थे बेटा, मेरे फटे जूते से काम चल जाता था।",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "U"
+    ],
+    "pose": {
+     "R": "slump",
+     "U": "explain"
+    },
+    "ex": {
+     "R": "sad",
+     "U": "sad"
+    }
+   },
+   {
+    "who": "R",
+    "text": "आज खुद कमाता हूँ पापा, पर आपकी कुर्बानी का क़र्ज़ कभी नहीं उतरेगा।",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "U"
+    ],
+    "pose": {
+     "R": "explain",
+     "U": "idle"
+    },
+    "ex": {
+     "R": "sad",
+     "U": "smile"
+    }
+   },
+   {
+    "who": "N",
+    "text": "अपने पापा की कौन सी बात आपको सबसे ज़्यादा याद आती है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "U"
+    ],
+    "pose": {
+     "R": "wave",
+     "U": "wave"
+    },
+    "ex": {
+     "R": "smile",
+     "U": "smile"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v20261213-6-flat7-store-room-lal-aankhein",
+  "ep": "",
+  "series": "flat7",
+  "badge": "KAALI RAAT",
+  "hook": "अँधेरे स्टोर रूम में दो लाल आँखें चमक रही थीं!",
+  "title": "स्टोर रूम में रात 1 बजे किसकी लाल आँखें थीं? 👀 #Shorts",
+  "description": "रात 1 बजे स्टोर रूम से सामान लेने गए रमेश को कोने में दो लाल आँखें दिखीं। आगे क्या हुआ?\n#RameshKiKahaniya #BhootComedy #HindiCartoon #Shorts",
+  "caption": "अँधेरे स्टोर रूम में दो लाल आँखें चमक रही थीं! क्या आप अँधेरे कमरे में अकेले जाते हो? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #KaaliRaat #HindiShorts #Cartoon",
+  "lines": [
+   {
+    "who": "N",
+    "text": "अँधेरे स्टोर रूम में दो लाल आँखें चमक रही थीं!",
+    "set": "store",
+    "cast": [
+     "R",
+     "K"
+    ],
+    "pose": {
+     "R": "shock"
+    },
+    "ex": {
+     "R": "shock"
+    },
+    "show": {
+     "icon": "👀",
+     "text": "दो लाल आँखें"
+    },
+    "fx": [
+     "dark"
+    ]
+   },
+   {
+    "who": "R",
+    "text": "चौकीदार काका बचाओ, स्टोर में कोई चुड़ैल घुस आई है!",
+    "set": "door (andhera corridor)",
+    "cast": [
+     "R",
+     "K"
+    ],
+    "pose": {
+     "R": "shock",
+     "K": "shock"
+    },
+    "ex": {
+     "R": "shock",
+     "K": "worried"
+    },
+    "fx": [
+     "shake"
+    ]
+   },
+   {
+    "who": "K",
+    "text": "अरे साहब डरो मत, मेरा डंडा लाओ अभी भगाता हूँ!",
+    "set": "door (andhera corridor)",
+    "cast": [
+     "R",
+     "K"
+    ],
+    "pose": {
+     "R": "worried",
+     "K": "point"
+    },
+    "ex": {
+     "R": "worried",
+     "K": "angry"
+    }
+   },
+   {
+    "who": "R",
+    "text": "काका संभलकर, वो बिल्कुल हिल नहीं रही है!",
+    "set": "store",
+    "cast": [
+     "R",
+     "K"
+    ],
+    "pose": {
+     "R": "point",
+     "K": "idle"
+    },
+    "ex": {
+     "R": "shock",
+     "K": "worried"
+    }
+   },
+   {
+    "who": "K",
+    "text": "अरे लाइट जलाता हूँ, पहले शक्ल तो देखें इसकी!",
+    "set": "store",
+    "cast": [
+     "R",
+     "K"
+    ],
+    "pose": {
+     "R": "shock",
+     "K": "pointUp"
+    },
+    "ex": {
+     "R": "shock",
+     "K": "neutral"
+    },
+    "fx": [
+     "flash"
+    ]
+   },
+   {
+    "who": "K",
+    "text": "हद है साहब, ये तो आपका पुराना वाई-फाई राउटर है!",
+    "set": "store",
+    "cast": [
+     "R",
+     "K"
+    ],
+    "pose": {
+     "R": "slump",
+     "K": "explain"
+    },
+    "ex": {
+     "R": "sad",
+     "K": "happy"
+    },
+    "show": {
+     "icon": "📡",
+     "text": "Wi-Fi की लाल लाइट"
+    }
+   },
+   {
+    "who": "R",
+    "text": "ओह तेरी, रिचार्ज खत्म होने पर इसकी लाल बत्ती जलती है!",
+    "set": "store",
+    "cast": [
+     "R",
+     "K"
+    ],
+    "pose": {
+     "R": "idea",
+     "K": "idle"
+    },
+    "ex": {
+     "R": "smile",
+     "K": "smile"
+    }
+   },
+   {
+    "who": "N",
+    "text": "कभी अँधेरे में किसी चीज़ को भूत समझा है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "store",
+    "cast": [
+     "R",
+     "K"
+    ],
+    "pose": {
+     "R": "wave",
+     "K": "wave"
+    },
+    "ex": {
+     "R": "smile",
+     "K": "happy"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v20261213-7-comedy-dost-parking-jaam",
+  "ep": "",
+  "series": "comedy",
+  "badge": "FULL ON COMEDY",
+  "hook": "सिर्फ दो मिनट में गाड़ी निकालेंगे, 45 मिनट जाम में फंसे!",
+  "title": "गली की पार्किंग में फंसा रमेश और दोस्त 🚗 #Shorts",
+  "description": "रमेश और उसका दोस्त जल्दी निकलने के चक्कर में गली की पार्किंग में ही फंस गए।\n#RameshKiKahaniya #DostComedy #HindiCartoon #Shorts",
+  "caption": "सिर्फ दो मिनट में गाड़ी निकालेंगे, 45 मिनट जाम में फंसे! गली की पार्किंग से आप भी परेशान हो? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #ComedyShorts #HindiShorts #Cartoon",
+  "lines": [
+   {
+    "who": "N",
+    "text": "सिर्फ दो मिनट में गाड़ी निकालेंगे, 45 मिनट जाम में फंसे!",
+    "set": "road (gali/dukaanein/auto)",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "worried",
+     "F": "slump"
+    },
+    "ex": {
+     "R": "worried",
+     "F": "worried"
+    },
+    "show": {
+     "icon": "🚗",
+     "text": "45 मिनट जाम"
+    }
+   },
+   {
+    "who": "F",
+    "text": "भाई आगे स्कूटी है और पीछे ऑटो, कार हिलेगी कैसे?",
+    "set": "road (gali/dukaanein/auto)",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "idle",
+     "F": "explain"
+    },
+    "ex": {
+     "R": "worried",
+     "F": "worried"
+    }
+   },
+   {
+    "who": "R",
+    "text": "टेंशन मत ले, थोड़ा आगे लेकर बैक कर लूँगा आराम से।",
+    "set": "road (gali/dukaanein/auto)",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "pointUp",
+     "F": "ear"
+    },
+    "ex": {
+     "R": "happy",
+     "F": "neutral"
+    }
+   },
+   {
+    "who": "N",
+    "text": "रमेश ने दो इंच आगे बढ़ाया और शीशा दीवार से छू गया।",
+    "set": "road (gali/dukaanein/auto)",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "shock",
+     "F": "shock"
+    },
+    "ex": {
+     "R": "shock",
+     "F": "shock"
+    },
+    "fx": [
+     "shake"
+    ]
+   },
+   {
+    "who": "F",
+    "text": "गाड़ी बाहर निकालने आए थे या दीवार नापने आए हो भाई?",
+    "set": "road (gali/dukaanein/auto)",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "slump",
+     "F": "point"
+    },
+    "ex": {
+     "R": "sad",
+     "F": "smile"
+    }
+   },
+   {
+    "who": "R",
+    "text": "एक काम करते हैं, ऑटो वाले को फोन करके बुलवाते हैं।",
+    "set": "road (gali/dukaanein/auto)",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "idea",
+     "F": "idle"
+    },
+    "ex": {
+     "R": "happy",
+     "F": "neutral"
+    },
+    "show": {
+     "icon": "📱",
+     "text": "ऑटो वाले को कॉल"
+    },
+    "fx": [
+     "phone"
+    ]
+   },
+   {
+    "who": "F",
+    "text": "अरे भाई, ये कार तो तुम्हारी ही नहीं, पड़ोसी की है!",
+    "set": "road (gali/dukaanein/auto)",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "shock",
+     "F": "explain"
+    },
+    "ex": {
+     "R": "shock",
+     "F": "happy"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "N",
+    "text": "क्या आपने कभी ग़लत गाड़ी में बैठकर टाइम बर्बाद किया है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "road (gali/dukaanein/auto)",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "slump",
+     "F": "wave"
+    },
+    "ex": {
+     "R": "sad",
+     "F": "smile"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v20261213-8-comedy-office-camera-on",
+  "ep": "",
+  "series": "comedy",
+  "badge": "FULL ON COMEDY",
+  "hook": "मीटिंग में कैमरा ऑन… और रमेश बनियान में था!",
+  "title": "ऑफिस मीटिंग में बनियान में पकड़ा गया रमेश 😂 #Shorts",
+  "description": "ऑफिस की ज़रूरी मीटिंग चल रही थी और रमेश का कैमरा गलती से चालू हो गया। बॉस का रिएक्शन देखो!\n#RameshKiKahaniya #OfficeComedy #WFH #Shorts",
+  "caption": "मीटिंग में कैमरा ऑन… और रमेश बनियान में था! आपके साथ कभी कैमरा ऑन वाला कांड हुआ है? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #WorkFromHome #HindiShorts #Cartoon",
+  "lines": [
+   {
+    "who": "N",
+    "text": "मीटिंग में कैमरा ऑन… और रमेश बनियान में था!",
+    "set": "bedroom",
+    "cast": [
+     "R",
+     "M"
+    ],
+    "pose": {
+     "R": "idle",
+     "M": "explain"
+    },
+    "ex": {
+     "R": "happy",
+     "M": "neutral"
+    },
+    "show": {
+     "icon": "📹",
+     "text": "Camera ON"
+    }
+   },
+   {
+    "who": "M",
+    "text": "रमेश, क्लाइंट सामने है और तुम बनियान में बैठे हो?",
+    "set": "office",
+    "cast": [
+     "R",
+     "M"
+    ],
+    "pose": {
+     "R": "shock",
+     "M": "angry"
+    },
+    "ex": {
+     "R": "shock",
+     "M": "angry"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "R",
+    "text": "सर, नेटवर्क खराब है, मेरी स्क्रीन फ्रीज़ हो गई है!",
+    "set": "bedroom",
+    "cast": [
+     "R",
+     "M"
+    ],
+    "pose": {
+     "R": "shock",
+     "M": "angry"
+    },
+    "ex": {
+     "R": "worried",
+     "M": "angry"
+    }
+   },
+   {
+    "who": "N",
+    "text": "रमेश मूर्ति बनकर बैठ गया, साँस भी रोक ली।",
+    "set": "bedroom",
+    "cast": [
+     "R",
+     "M"
+    ],
+    "pose": {
+     "R": "shock",
+     "M": "idle"
+    },
+    "ex": {
+     "R": "shock",
+     "M": "neutral"
+    }
+   },
+   {
+    "who": "M",
+    "text": "अगर स्क्रीन फ्रीज़ है तो पीछे पंखा कैसे घूम रहा है?",
+    "set": "office",
+    "cast": [
+     "R",
+     "M"
+    ],
+    "pose": {
+     "R": "shock",
+     "M": "point"
+    },
+    "ex": {
+     "R": "shock",
+     "M": "angry"
+    },
+    "show": {
+     "icon": "🌀",
+     "text": "पंखा चल रहा है"
+    }
+   },
+   {
+    "who": "R",
+    "text": "सर ये नया AI बैकग्राउंड है, बिल्कुल असली जैसा दिखता है!",
+    "set": "bedroom",
+    "cast": [
+     "R",
+     "M"
+    ],
+    "pose": {
+     "R": "explain",
+     "M": "shock"
+    },
+    "ex": {
+     "R": "smile",
+     "M": "shock"
+    }
+   },
+   {
+    "who": "M",
+    "text": "कल सुबह 9 बजे ऑफिस आओ, तुम्हारा AI वहीं ठीक करूँगा!",
+    "set": "office",
+    "cast": [
+     "R",
+     "M"
+    ],
+    "pose": {
+     "R": "slump",
+     "M": "angry"
+    },
+    "ex": {
+     "R": "sad",
+     "M": "angry"
+    }
+   },
+   {
+    "who": "N",
+    "text": "आपका सबसे मज़ेदार वर्क फ्रॉम होम किस्सा कौन सा है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "bedroom",
+    "cast": [
+     "R",
+     "M"
+    ],
+    "pose": {
+     "R": "wave",
+     "M": "idle"
+    },
+    "ex": {
+     "R": "sad",
+     "M": "angry"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v20261213-9-ai-fake-parcel-otp-dhokha",
+  "ep": "",
+  "series": "ai",
+  "badge": "RAMESH VS AI",
+  "hook": "पार्सल डिलीवरी का कॉल आया, पर आवाज़ बिल्कुल असली थी!",
+  "title": "AI वॉइस कॉल के जाल में फंसते-फंसते बचा रमेश 🤖 #Shorts",
+  "description": "रमेश को पार्सल के नाम पर कॉल आया, पर एक छोटी सी बात से धोखा पकड़ में आ गया।\n#RameshKiKahaniya #RameshVsAI #OnlineScam #Shorts",
+  "caption": "पार्सल डिलीवरी का कॉल आया, पर आवाज़ बिल्कुल असली थी! ऐसे फेक कॉल से आप कैसे बचते हो? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #RameshVsAI #HindiShorts #Cartoon",
+  "lines": [
+   {
+    "who": "N",
+    "text": "पार्सल डिलीवरी का कॉल आया, पर आवाज़ बिल्कुल असली थी!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "idle",
+     "B": "explain"
+    },
+    "ex": {
+     "R": "neutral",
+     "B": "smile"
+    },
+    "show": {
+     "icon": "📦",
+     "text": "पार्सल कॉल"
+    },
+    "fx": [
+     "phone"
+    ]
+   },
+   {
+    "who": "B",
+    "text": "सर आपका पार्सल गेट पर है, कन्फर्म करने के लिए OTP बताओ।",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "ear",
+     "B": "pointUp"
+    },
+    "ex": {
+     "R": "neutral",
+     "B": "smile"
+    }
+   },
+   {
+    "who": "R",
+    "text": "अरे भाई, मैंने तो आज कुछ ऑर्डर ही नहीं किया!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "explain",
+     "B": "idle"
+    },
+    "ex": {
+     "R": "worried",
+     "B": "neutral"
+    }
+   },
+   {
+    "who": "B",
+    "text": "आपकी बीवी ने मँगवाया है सर, जल्दी OTP दे दो!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "shock",
+     "B": "point"
+    },
+    "ex": {
+     "R": "worried",
+     "B": "evil"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "R",
+    "text": "रुको, मैं बीवी से पूछ लेता हूँ क्या मँगवाया है।",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "idea",
+     "B": "idle"
+    },
+    "ex": {
+     "R": "neutral",
+     "B": "worried"
+    }
+   },
+   {
+    "who": "R",
+    "text": "अरे भाई, बीवी तो अभी मायके में है, पार्सल कहाँ से आया?",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "pointUp",
+     "B": "shock"
+    },
+    "ex": {
+     "R": "happy",
+     "B": "shock"
+    },
+    "show": {
+     "icon": "🚫",
+     "text": "फेक कॉल पकड़ा गया"
+    }
+   },
+   {
+    "who": "B",
+    "text": "इतना दिमाग मत लगाओ सर, बस चार नंबर ही तो माँग रहा था!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "cheer",
+     "B": "slump"
+    },
+    "ex": {
+     "R": "happy",
+     "B": "sad"
+    }
+   },
+   {
+    "who": "N",
+    "text": "ऑनलाइन ठगी से बचने की आपकी सबसे पक्की आदत कौन सी है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "B"
+    ],
+    "pose": {
+     "R": "wave",
+     "B": "idle"
+    },
+    "ex": {
+     "R": "smile",
+     "B": "sad"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v20261213-10-comedy-gym-fee",
+  "ep": "",
+  "series": "comedy",
+  "badge": "PAISA PANGA",
+  "hook": "₹6,000 की जिम फीस भरी… पर रमेश वहाँ करता क्या है?",
+  "title": "₹6,000 की जिम फीस और रमेश का असली राज़ 😂 #Shorts",
+  "description": "रमेश ने ₹6,000 की जिम फीस भर दी और रोज़ जिम जाता भी है, पर वहाँ जाकर क्या करता है?\n#RameshKiKahaniya #PaisaPanga #ComedyShorts #Shorts",
+  "caption": "₹6,000 की जिम फीस भरी… पर रमेश वहाँ करता क्या है? आपके घर में भी ऐसा कोई बहाना चलता है? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #PaisaPanga #HindiShorts #Cartoon",
+  "lines": [
+   {
+    "who": "N",
+    "text": "₹6,000 की जिम फीस भरी… पर रमेश वहाँ करता क्या है?",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "cheer",
+     "W": "explain"
+    },
+    "ex": {
+     "R": "happy",
+     "W": "neutral"
+    },
+    "show": {
+     "icon": "🏋️",
+     "text": "फीस: ₹6,000"
+    }
+   },
+   {
+    "who": "R",
+    "text": "देखा, पूरे ₹6,000 भर दिए और मैं रोज़ जिम जा रहा हूँ!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "pointUp",
+     "W": "idle"
+    },
+    "ex": {
+     "R": "happy",
+     "W": "neutral"
+    }
+   },
+   {
+    "who": "W",
+    "text": "तो एक महीने में भी वजन क्यों नहीं घटा तुम्हारा?",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "idle",
+     "W": "point"
+    },
+    "ex": {
+     "R": "worried",
+     "W": "angry"
+    }
+   },
+   {
+    "who": "R",
+    "text": "अरे वहाँ ट्रेनर बहुत मेहनत करवाता है, बस थक जाता हूँ।",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "explain",
+     "W": "ear"
+    },
+    "ex": {
+     "R": "smile",
+     "W": "neutral"
+    }
+   },
+   {
+    "who": "W",
+    "text": "आज जिम से फोन आया, बोले डंबल हाथ भी नहीं लगाते!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "shock",
+     "W": "pointUp"
+    },
+    "ex": {
+     "R": "shock",
+     "W": "angry"
+    },
+    "show": {
+     "icon": "📶",
+     "text": "जिम का Free Wi-Fi"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "R",
+    "text": "अरे घर का नेट स्लो था, तो जिम के free Wi-Fi पर मैच देखता हूँ!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "slump",
+     "W": "shock"
+    },
+    "ex": {
+     "R": "sad",
+     "W": "angry"
+    }
+   },
+   {
+    "who": "W",
+    "text": "₹6,000 में मैच देखने के लिए जिम कौन जाता है?",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "slump",
+     "W": "point"
+    },
+    "ex": {
+     "R": "worried",
+     "W": "angry"
+    }
+   },
+   {
+    "who": "N",
+    "text": "आपने कभी free Wi-Fi के लिए ऐसा जुगाड़ लगाया है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "wave",
+     "W": "slump"
+    },
+    "ex": {
+     "R": "smile",
+     "W": "sad"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v20261213-11-flat7-aaina-mein-perchhai",
+  "ep": "",
+  "series": "flat7",
+  "badge": "KAALI RAAT",
+  "hook": "रात 2 बजे आईने में देखा, परछाई हिली पर रमेश खड़ा था!",
+  "title": "रात 2 बजे आईने की परछाई ने चौंकाया 😱 #Shorts",
+  "description": "रात 2 बजे वॉशरूम के पास रमेश को अजीब परछाई दिखी। आगे क्या हुआ देखो!\n#RameshKiKahaniya #KaaliRaat #HorrorComedy #Shorts",
+  "caption": "रात 2 बजे आईने में देखा, परछाई हिली पर रमेश खड़ा था! रात में अजीब साए से डर लगता है? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #KaaliRaat #HindiShorts #Cartoon",
+  "lines": [
+   {
+    "who": "N",
+    "text": "रात 2 बजे आईने में देखा, परछाई हिली पर रमेश खड़ा था!",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "shock",
+     "W": "idle"
+    },
+    "ex": {
+     "R": "shock",
+     "W": "neutral"
+    },
+    "show": {
+     "icon": "🪞",
+     "text": "रात 2:00 बजे"
+    },
+    "fx": [
+     "dark",
+     "zoom"
+    ]
+   },
+   {
+    "who": "R",
+    "text": "अरे सुनो, सामने वाला मेरी शक्ल देखकर हाथ हिला रहा है!",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "shock",
+     "W": "shock"
+    },
+    "ex": {
+     "R": "shock",
+     "W": "worried"
+    },
+    "fx": [
+     "shake"
+    ]
+   },
+   {
+    "who": "W",
+    "text": "मेरे फोन में बस 3% battery है, जल्दी बाहर चलो!",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "worried",
+     "W": "point"
+    },
+    "ex": {
+     "R": "worried",
+     "W": "worried"
+    },
+    "show": {
+     "icon": "🪫",
+     "text": "3% Battery"
+    }
+   },
+   {
+    "who": "R",
+    "text": "नहीं, मैं पास जाकर देखता हूँ आखिर कौन है!",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "pointUp",
+     "W": "ear"
+    },
+    "ex": {
+     "R": "worried",
+     "W": "worried"
+    }
+   },
+   {
+    "who": "N",
+    "text": "रमेश ने लाइट ऑन की तो असली माजरा सामने आया।",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "shock",
+     "W": "idle"
+    },
+    "ex": {
+     "R": "shock",
+     "W": "neutral"
+    },
+    "fx": [
+     "flash"
+    ]
+   },
+   {
+    "who": "R",
+    "text": "अरे ये तो आईना नहीं, काँच के पार मेरा पड़ोसी है!",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "idea",
+     "W": "shock"
+    },
+    "ex": {
+     "R": "happy",
+     "W": "shock"
+    },
+    "show": {
+     "icon": "🪟",
+     "text": "काँच की खिड़की"
+    }
+   },
+   {
+    "who": "W",
+    "text": "काँच इतना साफ़ किया कि सामने वाला पड़ोसी आईना लगने लगा!",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "slump",
+     "W": "explain"
+    },
+    "ex": {
+     "R": "sad",
+     "W": "smile"
+    }
+   },
+   {
+    "who": "N",
+    "text": "क्या आपने कभी साफ़ काँच को आईना समझकर धोखा खाया है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "W"
+    ],
+    "pose": {
+     "R": "slump",
+     "W": "wave"
+    },
+    "ex": {
+     "R": "sad",
+     "W": "smile"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v20261213-12-comedy-dadi-tv-remote",
+  "ep": "",
+  "series": "comedy",
+  "badge": "FULL ON COMEDY",
+  "hook": "दादी ने रिमोट में बोला 'पुराने गाने', टीवी पर कुछ और!",
+  "title": "दादी और स्मार्ट रिमोट की मज़ेदार गड़बड़ 😂 #Shorts",
+  "description": "दादी ने टीवी के वॉइस रिमोट में गाने चलाए, पर रिमोट ने कुछ और ही समझ लिया।\n#RameshKiKahaniya #DadiComedy #HindiCartoon #Shorts",
+  "caption": "दादी ने रिमोट में बोला 'पुराने गाने', टीवी पर कुछ और! आपके घर में दादी-नानी टीवी कैसे चलाती हैं? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #ComedyShorts #HindiShorts #Cartoon",
+  "lines": [
+   {
+    "who": "N",
+    "text": "दादी ने रिमोट में बोला 'पुराने गाने', टीवी पर कुछ और!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "shock",
+     "D": "point"
+    },
+    "ex": {
+     "R": "shock",
+     "D": "neutral"
+    },
+    "show": {
+     "icon": "📺",
+     "text": "Voice Remote"
+    },
+    "fx": [
+     "shake"
+    ]
+   },
+   {
+    "who": "D",
+    "text": "अरे रमेश, ये डिब्बा मेरी आवाज़ सुनकर चुप क्यों हो गया?",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "idle",
+     "D": "explain"
+    },
+    "ex": {
+     "R": "smile",
+     "D": "worried"
+    }
+   },
+   {
+    "who": "R",
+    "text": "दादी ये वॉइस रिमोट है, बटन दबाकर बोलना पड़ता है।",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "explain",
+     "D": "ear"
+    },
+    "ex": {
+     "R": "happy",
+     "D": "neutral"
+    }
+   },
+   {
+    "who": "D",
+    "text": "मैंने तो साफ़ बोला— पुराने गाने लगा दो बेटा!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "shock",
+     "D": "pointUp"
+    },
+    "ex": {
+     "R": "shock",
+     "D": "happy"
+    }
+   },
+   {
+    "who": "N",
+    "text": "टीवी पर गानों की जगह 'पुराने गन्ने के दाम' चलने लगा।",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "slump",
+     "D": "shock"
+    },
+    "ex": {
+     "R": "worried",
+     "D": "shock"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "R",
+    "text": "दादी आपने 'पुराने गाने' बोला, रिमोट ने 'पुराने गन्ने' समझ लिया!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "idea",
+     "D": "shock"
+    },
+    "ex": {
+     "R": "happy",
+     "D": "shock"
+    },
+    "show": {
+     "icon": "🌾",
+     "text": "पुराने गाने vs गन्ने"
+    }
+   },
+   {
+    "who": "D",
+    "text": "बढ़िया है, गन्ने का भाव तो पता चल गया, अब रस भी मँगवा दे!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "slump",
+     "D": "cheer"
+    },
+    "ex": {
+     "R": "smile",
+     "D": "happy"
+    }
+   },
+   {
+    "who": "N",
+    "text": "घर के बुज़ुर्गों का सबसे प्यारा टेक किस्सा कौन सा है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "hall (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "wave",
+     "D": "wave"
+    },
+    "ex": {
+     "R": "smile",
+     "D": "happy"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v20261213-13-comedy-park-subah-walk",
+  "ep": "",
+  "series": "comedy",
+  "badge": "FULL ON COMEDY",
+  "hook": "सुबह 5 बजे दौड़ने निकले, 10 मिनट में जलेबी पर पहुंचे!",
+  "title": "सुबह 5 बजे पार्क जाने का भूत 10 मिनट में उतरा 🏃‍♂️ #Shorts",
+  "description": "रमेश और उसका दोस्त सुबह 5 बजे फिटनेस बनाने पार्क गए, लेकिन वहाँ कुछ और ही हो गया।\n#RameshKiKahaniya #FitnessComedy #HindiCartoon #Shorts",
+  "caption": "सुबह 5 बजे दौड़ने निकले, 10 मिनट में जलेबी पर पहुंचे! आप सुबह कितने बजे उठते हो? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #MorningWalk #HindiShorts #Cartoon",
+  "lines": [
+   {
+    "who": "N",
+    "text": "सुबह 5 बजे दौड़ने निकले, 10 मिनट में जलेबी पर पहुंचे!",
+    "set": "park",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "cheer",
+     "F": "cheer"
+    },
+    "ex": {
+     "R": "happy",
+     "F": "happy"
+    },
+    "show": {
+     "icon": "⏰",
+     "text": "सुबह 5:00 बजे"
+    }
+   },
+   {
+    "who": "F",
+    "text": "भाई आज पूरे पाँच किलोमीटर दौड़कर पेट अंदर कर लेंगे!",
+    "set": "park",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "pointUp",
+     "F": "point"
+    },
+    "ex": {
+     "R": "happy",
+     "F": "happy"
+    }
+   },
+   {
+    "who": "R",
+    "text": "बिल्कुल, मेरी स्मार्टवॉच भी चालू है, हर कदम गिनेगी।",
+    "set": "park",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "explain",
+     "F": "idle"
+    },
+    "ex": {
+     "R": "smile",
+     "F": "smile"
+    },
+    "show": {
+     "icon": "⌚",
+     "text": "200 Steps"
+    }
+   },
+   {
+    "who": "N",
+    "text": "सिर्फ एक चक्कर लगाते ही दोनों की साँस फूलने लगी।",
+    "set": "park",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "slump",
+     "F": "slump"
+    },
+    "ex": {
+     "R": "worried",
+     "F": "worried"
+    }
+   },
+   {
+    "who": "R",
+    "text": "यार ये पार्क के बाहर गरम जलेबी की खुशबू आ रही है!",
+    "set": "park",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "idea",
+     "F": "shock"
+    },
+    "ex": {
+     "R": "happy",
+     "F": "shock"
+    },
+    "show": {
+     "icon": "🥨",
+     "text": "गरमागरम जलेबी"
+    }
+   },
+   {
+    "who": "F",
+    "text": "सही कहा भाई, खाली पेट दौड़ने से चक्कर आ सकते हैं!",
+    "set": "road (gali/dukaanein/auto)",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "happy",
+     "F": "explain"
+    },
+    "ex": {
+     "R": "happy",
+     "F": "happy"
+    }
+   },
+   {
+    "who": "R",
+    "text": "दो प्लेट जलेबी खाकर कल से पक्का दौड़ेंगे!",
+    "set": "road (gali/dukaanein/auto)",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "cheer",
+     "F": "cheer"
+    },
+    "ex": {
+     "R": "happy",
+     "F": "happy"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "N",
+    "text": "आपका फिटनेस प्लान कितने दिन चलता है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "road (gali/dukaanein/auto)",
+    "cast": [
+     "R",
+     "F"
+    ],
+    "pose": {
+     "R": "wave",
+     "F": "wave"
+    },
+    "ex": {
+     "R": "smile",
+     "F": "smile"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v20261213-14-dil-bachpan-ka-gullak",
+  "ep": "",
+  "series": "dil",
+  "badge": "DIL KI BAAT",
+  "hook": "अलमारी साफ़ करते हुए रमेश को 15 साल पुरानी गुल्लक मिली!",
+  "title": "15 साल पुरानी गुल्लक ने रमेश को रुला दिया ❤️ #Shorts",
+  "description": "पुरानी अलमारी साफ़ करते हुए रमेश को अपनी बचपन की गुल्लक मिली, जिसमें एक खास चीज़ थी।\n#RameshKiKahaniya #EmotionalStory #DilKiBaat #Shorts",
+  "caption": "अलमारी साफ़ करते हुए रमेश को 15 साल पुरानी गुल्लक मिली! क्या आपने भी बचपन में गुल्लक जोड़ी थी? ऐसी और कहानियों के लिए फॉलो करो! #RameshKiKahaniya #DilKiBaat #HindiShorts #Cartoon",
+  "lines": [
+   {
+    "who": "N",
+    "text": "अलमारी साफ़ करते हुए रमेश को 15 साल पुरानी गुल्लक मिली!",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "shock",
+     "D": "idle"
+    },
+    "ex": {
+     "R": "shock",
+     "D": "smile"
+    },
+    "show": {
+     "icon": "🏺",
+     "text": "पुरानी गुल्लक"
+    }
+   },
+   {
+    "who": "R",
+    "text": "माँ देखो, इसमें तो अभी भी सिक्कों की आवाज़ आ रही है!",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "happy",
+     "D": "explain"
+    },
+    "ex": {
+     "R": "happy",
+     "D": "smile"
+    }
+   },
+   {
+    "who": "D",
+    "text": "याद है बेटा, तू एक-एक रुपया जोड़कर साइकिल लेना चाहता था।",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "smile",
+     "D": "explain"
+    },
+    "ex": {
+     "R": "smile",
+     "D": "happy"
+    }
+   },
+   {
+    "who": "N",
+    "text": "रमेश ने गुल्लक खोली तो अंदर सिक्कों के साथ एक पर्ची थी।",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "shock",
+     "D": "idle"
+    },
+    "ex": {
+     "R": "worried",
+     "D": "smile"
+    },
+    "show": {
+     "icon": "📜",
+     "text": "पुरानी पर्ची"
+    },
+    "fx": [
+     "zoom"
+    ]
+   },
+   {
+    "who": "R",
+    "text": "माँ, इस पर लिखा है— 'माँ की दवाई के लिए पैसे'!",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "sad",
+     "D": "shock"
+    },
+    "ex": {
+     "R": "sad",
+     "D": "sad"
+    }
+   },
+   {
+    "who": "D",
+    "text": "तब तूने अपनी साइकिल छोड़कर मेरी दवाई के लिए पैसे बचाए थे।",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "sad",
+     "D": "explain"
+    },
+    "ex": {
+     "R": "sad",
+     "D": "sad"
+    }
+   },
+   {
+    "who": "R",
+    "text": "आज पास में गाड़ी है माँ, पर उन चिल्लर जितनी खुशी नहीं।",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "explain",
+     "D": "idle"
+    },
+    "ex": {
+     "R": "sad",
+     "D": "smile"
+    }
+   },
+   {
+    "who": "N",
+    "text": "आपके बचपन की सबसे प्यारी याद कौन सी है? ऐसी और कहानियों के लिए फॉलो करो!",
+    "set": "room (raat)",
+    "cast": [
+     "R",
+     "D"
+    ],
+    "pose": {
+     "R": "wave",
+     "D": "wave"
+    },
+    "ex": {
+     "R": "smile",
+     "D": "smile"
+    }
+   }
+  ]
+ }
+]
