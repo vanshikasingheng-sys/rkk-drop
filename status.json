@@ -265,13 +265,20 @@
    "result": "success",
    "reel": "v2-14-dil-papa-ki-ghadi",
    "run": "48927924518"
+  },
+  {
+   "at": "2026-12-13T09:48+05:30",
+   "kind": "reel",
+   "result": "success",
+   "reel": "v20261130-10-comedy-shaadi-season-teen-shaadi",
+   "run": "49065341823"
   }
  ],
- "updated": "2026-12-12T10:47+05:30",
- "waiting": 36,
+ "updated": "2026-12-13T09:48+05:30",
+ "waiting": 35,
  "next": [
-  "v20261130-10-comedy-shaadi-season-teen-shaadi",
   "v20261130-11-comedy-society-whatsapp-group",
-  "v20261130-12-comedy-metro-galat-direction"
+  "v20261130-12-comedy-metro-galat-direction",
+  "v20261130-9-dil-aakhri-train-ticket"
  ]
 }
