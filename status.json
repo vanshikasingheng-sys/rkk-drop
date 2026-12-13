@@ -272,9 +272,16 @@
    "result": "success",
    "reel": "v20261130-10-comedy-shaadi-season-teen-shaadi",
    "run": "49065341823"
+  },
+  {
+   "at": "2026-12-13T19:28+05:30",
+   "kind": "long",
+   "result": "success",
+   "reel": "v20261130-10-comedy-shaadi-season-teen-shaadi",
+   "run": "49118474680"
   }
  ],
- "updated": "2026-12-13T09:48+05:30",
+ "updated": "2026-12-13T19:28+05:30",
  "waiting": 35,
  "next": [
   "v20261130-11-comedy-society-whatsapp-group",
