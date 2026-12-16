@@ -36,7 +36,8 @@
   "v2-14-dil-papa-ki-ghadi",
   "v20261130-10-comedy-shaadi-season-teen-shaadi",
   "v20261130-11-comedy-society-whatsapp-group",
-  "v20261130-12-comedy-metro-galat-direction"
+  "v20261130-12-comedy-metro-galat-direction",
+  "v20261130-9-dil-aakhri-train-ticket"
  ],
  "days": {
   "2026-11-20": 3,
@@ -63,7 +64,8 @@
   "2026-12-12": 1,
   "2026-12-13": 1,
   "2026-12-14": 1,
-  "2026-12-15": 1
+  "2026-12-15": 1,
+  "2026-12-16": 1
  },
  "drop_files": [],
  "log": [
@@ -260,6 +262,11 @@
    "id": "v20261130-12-comedy-metro-galat-direction",
    "at": "2026-12-15T10:07+05:30",
    "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261130-12-comedy-metro-galat-direction.mp4"
+  },
+  {
+   "id": "v20261130-9-dil-aakhri-train-ticket",
+   "at": "2026-12-16T09:49+05:30",
+   "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261130-9-dil-aakhri-train-ticket.mp4"
   }
  ],
  "long_done": [
