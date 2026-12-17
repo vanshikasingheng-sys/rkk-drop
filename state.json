@@ -37,7 +37,8 @@
   "v20261130-10-comedy-shaadi-season-teen-shaadi",
   "v20261130-11-comedy-society-whatsapp-group",
   "v20261130-12-comedy-metro-galat-direction",
-  "v20261130-9-dil-aakhri-train-ticket"
+  "v20261130-9-dil-aakhri-train-ticket",
+  "v20261206-1-flat7-shaadi-tent-raat"
  ],
  "days": {
   "2026-11-20": 3,
@@ -65,7 +66,8 @@
   "2026-12-13": 1,
   "2026-12-14": 1,
   "2026-12-15": 1,
-  "2026-12-16": 1
+  "2026-12-16": 1,
+  "2026-12-17": 1
  },
  "drop_files": [],
  "log": [
@@ -267,6 +269,11 @@
    "id": "v20261130-9-dil-aakhri-train-ticket",
    "at": "2026-12-16T09:49+05:30",
    "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261130-9-dil-aakhri-train-ticket.mp4"
+  },
+  {
+   "id": "v20261206-1-flat7-shaadi-tent-raat",
+   "at": "2026-12-17T10:02+05:30",
+   "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261206-1-flat7-shaadi-tent-raat.mp4"
   }
  ],
  "long_done": [
