@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-22T17:30+05:30",
-   "kind": "reel",
-   "result": "success",
-   "reel": "comedy-2-iphone-emi-flex",
-   "run": "45017067896"
-  },
-  {
    "at": "2026-11-22T19:05+05:30",
    "kind": "long",
    "result": "success",
@@ -279,9 +272,16 @@
    "result": "success",
    "reel": "v20261130-14-dil-papa-ka-purana-coat",
    "run": "50602477249"
+  },
+  {
+   "at": "2026-12-20T18:53+05:30",
+   "kind": "long",
+   "result": "success",
+   "reel": "v20261130-14-dil-papa-ka-purana-coat",
+   "run": "50630682128"
   }
  ],
- "updated": "2026-12-20T14:52+05:30",
+ "updated": "2026-12-20T18:53+05:30",
  "waiting": 56,
  "next": [
   "v20261206-2-flat7-razai-teesra-pair",
