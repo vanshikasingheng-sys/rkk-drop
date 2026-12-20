@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-22T16:20+05:30",
-   "kind": "reel",
-   "result": "success",
-   "reel": "comedy-2-iphone-emi-flex",
-   "run": "45013820271"
-  },
-  {
    "at": "2026-11-22T17:30+05:30",
    "kind": "reel",
    "result": "success",
@@ -279,13 +272,20 @@
    "result": "success",
    "reel": "v20261206-3-comedy-sale-emi-bounce",
    "run": "50435661488"
+  },
+  {
+   "at": "2026-12-20T14:52+05:30",
+   "kind": "reel",
+   "result": "success",
+   "reel": "v20261130-14-dil-papa-ka-purana-coat",
+   "run": "50602477249"
   }
  ],
- "updated": "2026-12-19T08:50+05:30",
- "waiting": 43,
+ "updated": "2026-12-20T14:52+05:30",
+ "waiting": 56,
  "next": [
-  "v20261130-14-dil-papa-ka-purana-coat",
   "v20261206-2-flat7-razai-teesra-pair",
-  "v20261206-12-ai-gift-exchange-gullak"
+  "v20261206-12-ai-gift-exchange-gullak",
+  "v20261206-4-comedy-buffet-boss-pakda"
  ]
 }
