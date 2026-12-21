@@ -41,7 +41,8 @@
   "v20261206-1-flat7-shaadi-tent-raat",
   "v20261206-6-ai-salary-email-dhamki",
   "v20261206-3-comedy-sale-emi-bounce",
-  "v20261130-14-dil-papa-ka-purana-coat"
+  "v20261130-14-dil-papa-ka-purana-coat",
+  "v20261206-2-flat7-razai-teesra-pair"
  ],
  "days": {
   "2026-11-20": 3,
@@ -73,7 +74,8 @@
   "2026-12-17": 1,
   "2026-12-18": 1,
   "2026-12-19": 1,
-  "2026-12-20": 1
+  "2026-12-20": 1,
+  "2026-12-21": 1
  },
  "drop_files": [],
  "log": [
@@ -295,6 +297,11 @@
    "id": "v20261130-14-dil-papa-ka-purana-coat",
    "at": "2026-12-20T14:50+05:30",
    "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261130-14-dil-papa-ka-purana-coat.mp4"
+  },
+  {
+   "id": "v20261206-2-flat7-razai-teesra-pair",
+   "at": "2026-12-21T15:54+05:30",
+   "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261206-2-flat7-razai-teesra-pair.mp4"
   }
  ],
  "long_done": [
