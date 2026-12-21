@@ -1,8 +1,9 @@
 name: RKK auto reel
 on:
   schedule:
-    # 1 slot a day (UTC). Each scheduled run also waits a random 0-80 min, so post times vary.
-    - cron: "30 2 * * *"    # ~8:00-9:20 IST (morning)
+    # 2 slots a day (UTC). Each scheduled run also waits a random 0-80 min, so post times vary.
+    - cron: "47 5 * * *"    # ~11:15-12:35 IST
+    - cron: "13 13 * * *"   # ~18:45-20:05 IST (evening prime time)
   workflow_dispatch:
     inputs:
       reel_id: {description: "Build a specific reel id (optional)", required: false, default: ""}
