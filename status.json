@@ -1,13 +1,6 @@
 {
  "runs": [
   {
-   "at": "2026-11-22T22:00+05:30",
-   "kind": "reel",
-   "result": "success",
-   "reel": "kahani-2-boss-aur-5-percent-battery",
-   "run": "45041660789"
-  },
-  {
    "at": "2026-11-23T11:53+05:30",
    "kind": "reel",
    "result": "success",
@@ -279,13 +272,20 @@
    "result": "success",
    "reel": "v20261206-2-flat7-razai-teesra-pair",
    "run": "50769301512"
+  },
+  {
+   "at": "2026-12-22T19:31+05:30",
+   "kind": "reel",
+   "result": "success",
+   "reel": "v20261206-12-ai-gift-exchange-gullak",
+   "run": "51063461733"
   }
  ],
- "updated": "2026-12-21T15:58+05:30",
- "waiting": 55,
+ "updated": "2026-12-22T19:31+05:30",
+ "waiting": 54,
  "next": [
-  "v20261206-12-ai-gift-exchange-gullak",
   "v20261206-4-comedy-buffet-boss-pakda",
-  "v20261206-7-dil-kaka-ka-sweater"
+  "v20261206-7-dil-kaka-ka-sweater",
+  "v20261206-8-flat7-raat-3-baje-ghanti"
  ]
 }
