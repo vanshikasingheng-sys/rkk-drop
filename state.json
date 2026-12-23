@@ -44,7 +44,8 @@
   "v20261130-14-dil-papa-ka-purana-coat",
   "v20261206-2-flat7-razai-teesra-pair",
   "v20261206-12-ai-gift-exchange-gullak",
-  "v20261206-4-comedy-buffet-boss-pakda"
+  "v20261206-4-comedy-buffet-boss-pakda",
+  "v20261206-7-dil-kaka-ka-sweater"
  ],
  "days": {
   "2026-11-20": 3,
@@ -79,7 +80,7 @@
   "2026-12-20": 1,
   "2026-12-21": 1,
   "2026-12-22": 1,
-  "2026-12-23": 1
+  "2026-12-23": 2
  },
  "drop_files": [],
  "log": [
@@ -316,6 +317,11 @@
    "id": "v20261206-4-comedy-buffet-boss-pakda",
    "at": "2026-12-23T02:00+05:30",
    "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261206-4-comedy-buffet-boss-pakda.mp4"
+  },
+  {
+   "id": "v20261206-7-dil-kaka-ka-sweater",
+   "at": "2026-12-23T18:50+05:30",
+   "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261206-7-dil-kaka-ka-sweater.mp4"
   }
  ],
  "long_done": [
