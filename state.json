@@ -47,7 +47,8 @@
   "v20261206-4-comedy-buffet-boss-pakda",
   "v20261206-7-dil-kaka-ka-sweater",
   "v20261206-8-flat7-raat-3-baje-ghanti",
-  "v20261206-5-comedy-geyser-main-switch"
+  "v20261206-5-comedy-geyser-main-switch",
+  "v20261206-9-comedy-birthday-bill-split"
  ],
  "days": {
   "2026-11-20": 3,
@@ -83,7 +84,8 @@
   "2026-12-21": 1,
   "2026-12-22": 1,
   "2026-12-23": 2,
-  "2026-12-24": 2
+  "2026-12-24": 2,
+  "2026-12-25": 1
  },
  "drop_files": [],
  "log": [
@@ -335,6 +337,11 @@
    "id": "v20261206-5-comedy-geyser-main-switch",
    "at": "2026-12-24T18:27+05:30",
    "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261206-5-comedy-geyser-main-switch.mp4"
+  },
+  {
+   "id": "v20261206-9-comedy-birthday-bill-split",
+   "at": "2026-12-25T02:03+05:30",
+   "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261206-9-comedy-birthday-bill-split.mp4"
   }
  ],
  "long_done": [
