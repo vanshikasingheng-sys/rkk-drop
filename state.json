@@ -49,7 +49,8 @@
   "v20261206-8-flat7-raat-3-baje-ghanti",
   "v20261206-5-comedy-geyser-main-switch",
   "v20261206-9-comedy-birthday-bill-split",
-  "v20261206-13-dil-bus-stand-chai-uncle"
+  "v20261206-13-dil-bus-stand-chai-uncle",
+  "v20261206-10-comedy-baraat-kiraye-ka-coat"
  ],
  "days": {
   "2026-11-20": 3,
@@ -86,7 +87,8 @@
   "2026-12-22": 1,
   "2026-12-23": 2,
   "2026-12-24": 2,
-  "2026-12-25": 2
+  "2026-12-25": 2,
+  "2026-12-26": 1
  },
  "drop_files": [],
  "log": [
@@ -348,6 +350,11 @@
    "id": "v20261206-13-dil-bus-stand-chai-uncle",
    "at": "2026-12-25T18:45+05:30",
    "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261206-13-dil-bus-stand-chai-uncle.mp4"
+  },
+  {
+   "id": "v20261206-10-comedy-baraat-kiraye-ka-coat",
+   "at": "2026-12-26T02:02+05:30",
+   "url": "https://raw.githubusercontent.com/vanshikasingheng-sys/rkk-drop/media/rkk_v20261206-10-comedy-baraat-kiraye-ka-coat.mp4"
   }
  ],
  "long_done": [
